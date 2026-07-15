@@ -1,0 +1,11 @@
+# Internal planning artifact — kept locally, never published
+# (contains private absolute paths, other project names, and infra notes)
+docs/requirements_definition.md
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
